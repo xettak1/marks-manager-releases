@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-BKn4mjsp.js","./index-DlpGrvpy.js","./index-BM5M6SLW.css"])))=>i.map(i=>d[i]);
+import{r as e,s as t}from"./index-DlpGrvpy.js";var n=t(`App`,{web:()=>e(()=>import(`./web-BKn4mjsp.js`).then(e=>new e.AppWeb),__vite__mapDeps([0,1,2]),import.meta.url)});export{n as App};
